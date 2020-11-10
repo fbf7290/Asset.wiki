@@ -1,0 +1,6 @@
+UPDATE TIME : 8 P.M.
+
+1. clustersharding
+2. key : portfolioId
+3. State : version, calculated timestamp, statistics 
+4. 
